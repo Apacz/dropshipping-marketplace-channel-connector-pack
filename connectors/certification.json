@@ -1,0 +1,22 @@
+{
+  "type": "connector_certification_evidence",
+  "version": "0.1.0",
+  "package": "dropshipping-marketplace-channel-connector-pack",
+  "status": "sandbox_certified",
+  "checkedAgainst": [
+    "dropshipping_store_operator_menu",
+    "no_live_credentials",
+    "human_review_before_live",
+    "synthetic_demo_payloads"
+  ],
+  "requiredEvidence": [
+    "route_alias_present",
+    "capabilities_declared",
+    "events_declared",
+    "credential_policy_declared"
+  ],
+  "limitations": [
+    "No live provider credentials included.",
+    "No live supplier, carrier, payment, accounting, or marketplace API calls are enabled by default."
+  ]
+}

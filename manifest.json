@@ -1,0 +1,45 @@
+{
+  "packageName": "dropshipping-marketplace-channel-connector-pack",
+  "displayName": "Dropshipping Marketplace Channel Connector Pack",
+  "version": "0.1.0",
+  "scope": "connector",
+  "description": "Certified sandbox connector pack for marketplace listing drafts, policy checks, order import placeholders, and channel exception routing.",
+  "dependsOn": [
+    "CMS",
+    "Store",
+    "SCM",
+    "Documents"
+  ],
+  "maturity": "sandbox-certified",
+  "certification": {
+    "status": "sandbox_certified",
+    "certifiedFor": [
+      "dropshipping-store-solution-pack"
+    ],
+    "mode": "sandbox_or_human_review_required",
+    "liveCredentialPolicy": "not_included",
+    "evidence": "connectors/certification.json"
+  },
+  "connector": {
+    "provider": "Marketplace Channel Sandbox",
+    "category": "marketplace_channel",
+    "routeAlias": "marketplace_channels",
+    "capabilities": [
+      "marketplace_listing_draft",
+      "channel_policy_checklist",
+      "marketplace_order_import_placeholder",
+      "channel_exception_queue"
+    ],
+    "events": [
+      "marketplace_listing_draft_created",
+      "marketplace_policy_exception_opened",
+      "marketplace_order_import_previewed"
+    ]
+  },
+  "exports": {
+    "connectorContract": "connectors/connector.json",
+    "certificationEvidence": "connectors/certification.json",
+    "readme": "README.md"
+  },
+  "rolloutStatus": "sandbox-certified"
+}

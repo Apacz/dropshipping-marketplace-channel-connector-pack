@@ -1,0 +1,32 @@
+{
+  "type": "dropshipping_connector_contract",
+  "version": "0.1.0",
+  "package": "dropshipping-marketplace-channel-connector-pack",
+  "provider": "Marketplace Channel Sandbox",
+  "category": "marketplace_channel",
+  "mode": "sandbox",
+  "routeAlias": "marketplace_channels",
+  "requiredModules": [
+    "CMS",
+    "Store",
+    "SCM",
+    "Documents"
+  ],
+  "capabilities": [
+    "marketplace_listing_draft",
+    "channel_policy_checklist",
+    "marketplace_order_import_placeholder",
+    "channel_exception_queue"
+  ],
+  "events": [
+    "marketplace_listing_draft_created",
+    "marketplace_policy_exception_opened",
+    "marketplace_order_import_previewed"
+  ],
+  "safety": {
+    "requiresHumanReviewBeforeLive": true,
+    "storesCredentials": false,
+    "sendsLiveExternalRequestsByDefault": false,
+    "notes": "Connector pack is certified for sandbox/pilot use only; live provider credentials and production enablement require separate approval."
+  }
+}
